@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Stefan — Coaching</title>
+  <meta name="description" content="Semi-private group strength training and 1:1 coaching." />
+  <style>
+    :root { --bg:#0b0d10; --card:#12161c; --text:#e9eef5; --muted:#a9b4c0; --accent:#22c55e; }
+    *{box-sizing:border-box} body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial;
+      background:radial-gradient(1200px 600px at 20% 10%, #142034, transparent 60%),
+                 radial-gradient(900px 500px at 90% 20%, #0f2a1d, transparent 55%),
+                 var(--bg); color:var(--text);}
+    .wrap{max-width:980px;margin:0 auto;padding:56px 20px;}
+    .hero{display:grid;gap:18px;align-items:start}
+    .badge{display:inline-flex;gap:10px;align-items:center;background:rgba(34,197,94,.12);
+      color:var(--accent); border:1px solid rgba(34,197,94,.25); padding:8px 12px;border-radius:999px;
+      width:fit-content;font-weight:600}
+    h1{font-size:42px;line-height:1.05;margin:8px 0 0}
+    p{color:var(--muted);font-size:18px;line-height:1.6;margin:0}
+    .grid{display:grid;grid-template-columns:repeat(12,1fr);gap:16px;margin-top:28px}
+    .card{grid-column:span 12;background:rgba(18,22,28,.92);border:1px solid rgba(255,255,255,.08);
+      border-radius:18px;padding:18px;backdrop-filter:blur(6px)}
+    @media (min-width:860px){ .card.half{grid-column:span 6} }
+    .card h2{margin:0 0 8px;font-size:18px}
+    .card ul{margin:10px 0 0;padding-left:18px;color:var(--muted);line-height:1.7}
+    .cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+    a.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;
+      padding:12px 16px;border-radius:14px;text-decoration:none;font-weight:700}
+    .primary{background:var(--accent);color:#06210f}
+    .ghost{border:1px solid rgba(255,255,255,.14);color:var(--text)}
+    .foot{margin-top:26px;color:rgba(233,238,245,.65);font-size:13px}
+    .small{font-size:14px;color:var(--muted)}
+    code{background:rgba(255,255,255,.08);padding:2px 6px;border-radius:8px}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="hero">
+      <div class="badge">✅ Now taking enquiries</div>
+      <h1>Semi-Private Group Strength Training<br/>+ 1:1 Coaching</h1>
+      <p>
+        Squat, Bench, Deadlift—better technique, more strength, real progress.
+        Based in Sydney. Simple plans, hard work, measurable results.
+      </p>
+
+      <div class="cta">
+        <a class="btn primary" href="YOUR_BOOKING_LINK_HERE">Book a session</a>
+        <a class="btn ghost" href="mailto:YOUR_EMAIL_HERE">Email me</a>
+        <a class="btn ghost" href="YOUR_INSTAGRAM_LINK_HERE">Instagram</a>
+      </div>
+      <div class="small">Replace the links above (booking/email/Instagram) with your real ones.</div>
+    </div>
+
+    <section class="grid">
+      <div class="card half">
+        <h2>What you get</h2>
+        <ul>
+          <li>Technique coaching for SBD</li>
+          <li>Programming that matches your level</li>
+          <li>Accountability + progression tracking</li>
+          <li>Options: semi-private or 1:1</li>
+        </ul>
+      </div>
+
+      <div class="card half">
+        <h2>Pricing</h2>
+        <ul>
+          <li><strong>$50 per person</strong> (semi-private)</li>
+          <li>Discount for off-peak times</li>
+          <li>1:1 pricing available on request</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Location / times</h2>
+        <p class="small">
+          Add your gym/location and weekly availability here.
+          Example: <code>Mon 6am & 6pm • Fri 6am & 6pm</code>
+        </p>
+      </div>
+
+      <div class="card">
+        <h2>Contact</h2>
+        <p class="small">
+          Email: <code>YOUR_EMAIL_HERE</code> • IG: <code>@YOUR_HANDLE</code>
+        </p>
+      </div>
+    </section>
+
+    <div class="foot">
+      © <span id="y"></span> Stefan — Temporary site
+    </div>
+  </main>
+
+  <script>
+    document.getElementById("y").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
